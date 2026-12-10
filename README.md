@@ -1,6 +1,6 @@
 # Breast Cancer Classification using Support Vector Machine (SVM)
 
-A Machine Learning project demonstrating binary classification of breast cancer tumors (**Malignant** vs. **Benign**) using a non-linear Support Vector Classifier (`SVC`) and visualizing its 2D decision boundary.
+A Machine Learning project demonstrating binary classification of breast cancer tumors using a non-linear Support Vector Classifier (`SVC`) and visualizing its 2D decision boundary.
 
 ## Project Overview
 - **Dataset:** Built-in Breast Cancer Wisconsin dataset from `scikit-learn` (`569` samples). No external CSV download is required.
